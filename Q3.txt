@@ -1,0 +1,64 @@
+1. EMPLOYEE & HR — (10 Questions)
+
+Find employees whose salary is above the company average.
+List employees earning more than the highest salary in the HR department.
+Retrieve employee(s) with the 2nd highest salary (subquery).
+Retrieve employee(s) with the 3rd highest salary (nested subquery).
+List employees who joined before their department manager (correlated).
+Find departments where all employees earn more than ₹50,000.
+List employees who earn more than their manager (correlated).
+Get the youngest employee from each department.
+Find employees whose salary is above their department average (correlated).
+List employees who joined in the last 60 days compared to department average join-date.
+
+🟢 2. E-COMMERCE / ONLINE STORE — (10 Questions)
+
+List products priced above average price of their category.
+Retrieve customers who have spent more than the average total spending.
+Find products that were ordered more than the category average quantity.
+List customers who ordered the same product more than 3 times (subquery).
+Display customers who never ordered anything (NOT IN subquery).
+Retrieve products that were never ordered in last 6 months.
+Find customers who ordered items costing more than their average order value.
+List orders whose total amount is greater than the monthly average.
+Show the most expensive product ordered by each customer.
+Find customers who ordered products from all categories (set subquery).
+
+🟡 3. BANKING & FINANCE — (10 Questions)
+
+Get customers with balance greater than the average balance.
+Retrieve customers who deposited more than the bank’s average deposit
+List customers whose last transaction amount is higher than their average.
+Find accounts that have more than 3 transactions in a single day.
+Show customers whose credit limit is lower than their highest spend.
+Find customers who used ATM more than branch transactions.
+List customers whose total loan interest paid is above average.
+Identify customers who haven’t made any transactions in the last 365 days.
+Find customers who have multiple account types (Savings, Current).
+Retrieve accounts whose balance is below the branch average (correlated).
+
+🟣 4. HOSPITAL / HEALTHCARE — (10 Questions)
+
+List patients whose total visit count is above the hospital average.
+Retrieve doctors whose appointment count is above department average.
+Get patients admitted for more than the average stay duration.
+List doctors who treated more patients than the hospital-wide average.
+Show patients who visited more than average visits in past year.
+Find the most frequently diagnosed disease per department.
+List patients whose billing amount is above their own average bill (correlated).
+Retrieve doctors who have not treated any patient in last 6 months.
+Find patients who have taken more medicines than average patient.
+List doctors whose rating is above specialty average rating.
+
+🔴 5. SOCIAL MEDIA / APP-BASED COMPANIES — (10 Questions)
+
+Retrieve users with more followers than the average followers.
+List posts that received more likes than the average likes.
+Find users who liked posts more times than their own average (correlated).
+Show influencers whose engagement rate is higher than platform average.
+Retrieve posts that have more comments than the poster’s average comments.
+Find hashtags used more than platform-wide average hashtags.
+List users who received likes from the same user multiple times (correlated).
+Retrieve users who follow someone but are not followed back.
+List users who posted more than 10 posts this month (using subquery).
+Find users whose last login is earlier than the average last login.

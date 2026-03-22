@@ -1,0 +1,66 @@
+50 COMPLEX REAL-WORLD SQL JOIN QUESTIONS
+
+🔵 1. EMPLOYEE & HR SYSTEM — JOIN QUESTIONS
+
+List employees with their department names.
+Show employees who do not belong to any department (LEFT JOIN).
+Show departments that have no employees (RIGHT/LEFT JOIN).
+List employees along with manager names (SELF JOIN).
+Display each department with total employees and average salary.
+Show employees whose salary is greater than their manager’s salary.
+List employees along with their department head (manager_id).
+Show departments with highest paid employee in each.
+Retrieve employees with their department and manager in one query.
+List employees whose manager is in another department.
+
+🟢 2. E-COMMERCE / ONLINE STORE — JOIN QUESTIONS
+
+List all orders with customer name and product details.
+Display customers who ordered products from more than 3 categories.
+Find customers who ordered the same product multiple times.
+Show products with no orders (LEFT JOIN).
+List products with total quantity sold (JOIN + GROUP BY).
+Retrieve top 5 customers by total spend (JOIN orders + order_items).
+Show each product with revenue generated.
+Find customers who bought items from the "Electronics" category.
+Show orders delivered late (orders + shipment table).
+List all products purchased by customers from “Delhi”.
+
+🟡 3. BANKING & FINANCE — JOIN QUESTIONS
+
+List customers along with their account types.
+Show accounts with no transactions in last 3 months (LEFT JOIN).
+Retrieve customers with transactions above ₹1,00,000.
+Find customers who have both "Savings" and "Current" accounts.
+Show accounts with their last transaction date.
+Display failed transactions with customer details.
+Show customers with multiple accounts and total combined balance.
+List customers who never made any transactions (LEFT JOIN).
+Show loan customers whose EMI is overdue (JOIN loans + emi table).
+Retrieve customers with credit card limit exceeded.
+
+🟣 4. HOSPITAL & HEALTHCARE — JOIN QUESTIONS
+
+List patients with their assigned doctor.
+Show doctors with zero appointments today.
+Retrieve patients with the number of visits this year.
+Show patients admitted for more than 7 days (JOIN admission table).
+Show doctors along with their most frequent patient.
+List medicines used in treatments for each patient.
+Show patients treated by doctors from multiple departments.
+Show doctors with total appointments per week.
+Find patients who visited cardiology and orthopedics both.
+Display ICU beds currently occupied with patient names.
+
+🔴 5. SOCIAL MEDIA PLATFORM — JOIN QUESTIONS
+
+List users with total posts and total likes (multi-join).
+Find users who liked their own posts (SELF JOIN).
+List mutual followers (SELF JOIN on followers table).
+Retrieve most liked post with username.
+Show users whose posts got no likes (LEFT JOIN).
+Show posts with more than 10 comments (JOIN posts + comments).
+List hashtags used in top posts (JOIN posts + hashtags).
+Show users who follow someone but are not followed back.
+Retrieve chat list between two users (JOIN messages).
+Identify users with the highest engagement rate (joins + aggregates).

@@ -1,0 +1,47 @@
+DB ...
+-----------------------------
+
+Create database if not exists db_name;
+use db_name;
+drop database if exists db_name;
+show database;
+desc database;
+
+
+table ...
+---------------------------
+
+create table table_name(
+ col1 datatype constraint,
+ col2 datatype constraint
+);
+
+desc table_name;
+show tables;
+insert into table_name(col1, col2) values (col1_v1, col2_v1), (col1_v2, col2_v2);
+insert into table_name values (col1_v1, col2_v1), (col1_v2, col2_v2);
+update table_name set col1 = val1, col2 = val2 where condition;
+delete from table_name where condition;
+truncate table table_name;
+drop table table_name;
+
+
+Schema ...
+----------------------------
+
+alter table table_name add column col_name datatype constraint;
+alter table table_name drop column col_name;
+alter table table_name change column old_col_name new_col_name new_datatype new_constraint;
+alter table table_name modify col_name new_datatype new_constraint;
+alter table table_1 add foreign key col_1 references table2 col_2;
+alter table table_name rename to new_table_name;
+
+
+
+Fetch -----
+---------------
+
+Select
+
+
+
