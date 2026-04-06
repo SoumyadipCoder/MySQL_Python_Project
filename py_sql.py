@@ -40,3 +40,14 @@ con.commit()
 
 cursor.close()
 con.close()
+
+
+
+{(aksjn, ), }}{lasdnl,}}
+
+result = (xjajb,) / None
+
+if result == None:
+    isinstancecreate 
+
+pass = result[0]

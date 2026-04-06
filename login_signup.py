@@ -50,6 +50,7 @@ def login():
     else:
         print("Worng password.")
         login()
+    con.commit()
     cursor.close()
     con.close()
 
